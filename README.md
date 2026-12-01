@@ -49,6 +49,7 @@ You can also message Patrick Garrity on Linkedin here: https://www.linkedin.com/
 | CTM360 | Threat Cover | https://www.ctm360.com/ |
 | CVE Crowd | CVEs discussed on the Fediverse | https://cvecrowd.com/ |
 | cve-delta | Open-source CVE triage for Ubuntu servers | https://github.com/onur-yuksekkaya/cve-delta#how-it-works |
+| cve.day | Vulnerability database and alerts | https://cve.day/docs/api |
 | Cybeats | SBOM Studio | https://www.cybeats.com/sbom-studio |
 | CybelAngel | Asset Discovery & Monitoring | https://cybelangel.com/asset-discovery-and-monitoring/ |
 | Cyberwatch | Cyberwatch Vulnerability Management | https://cyberwatch.fr/veille/epss-quest-ce-que-lexploit-prediction-scoring-system/|
