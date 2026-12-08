@@ -45,6 +45,7 @@ You can also message Patrick Garrity on Linkedin here: https://www.linkedin.com/
 | Coalition | Coalition Exploit Scoring System | https://ess.coalitioninc.com/ |
 | ConnectSecure | ConnectSecure Vulnerability Management | https://connectsecure.com/news/product-update-epss-empowers-msps-to-tackle-high-risk-vulnerabilities |
 | Cowbell | Cowbell Insurance | https://cowbell.insure/ |
+| Cronzy | Cronzy Watch, vulnerability management for MSPs and IT teams | https://cronzy.com/product/vulnerability-prioritisation/ |
 | Culinda | Culinda Cloud Security | https://www.culinda.io/ |
 | CTM360 | Threat Cover | https://www.ctm360.com/ |
 | CVE Crowd | CVEs discussed on the Fediverse | https://cvecrowd.com/ |
