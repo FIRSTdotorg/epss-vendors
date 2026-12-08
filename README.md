@@ -129,6 +129,7 @@ You can also message Patrick Garrity on Linkedin here: https://www.linkedin.com/
 | Semgrep | Semgrep AppSec Platform | https://semgrep.dev/ |
 | SentinelOne | SentinelOne Vulnerability Management | https://www.sentinelone.com/platform/singularity-ranger-insights/ |
 | ServiceNow | ServiceNow Vulnerability Response | https://docs.servicenow.com/bundle/vancouver-security-management/page/product/secops-integration-vr/epss/concept/epss-vr-integration-overview.html |
+| ShadowSecurityScanner | Free desktop network vulnerability scanner that ranks findings by EPSS and CISA KEV | https://shadowsecurityscanner.com/epss-vulnerability-prioritization/ |
 | Shield Cyber | Attacker-centric Exposure Management | https://www.shieldcyber.io/ |
 | Shodan | CVEDB API | https://cvedb.shodan.io/ |
 | SideChannel | Enclave | https://sidechannel.com/blog/enhance-your-security-measures-with-effective-epss-and-exposure-management/ |
