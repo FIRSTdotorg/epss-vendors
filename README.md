@@ -135,6 +135,7 @@ You can also message Patrick Garrity on Linkedin here: https://www.linkedin.com/
 | ServiceNow | ServiceNow Vulnerability Response | https://docs.servicenow.com/bundle/vancouver-security-management/page/product/secops-integration-vr/epss/concept/epss-vr-integration-overview.html |
 | ShadowSecurityScanner | Free desktop network vulnerability scanner that ranks findings by EPSS and CISA KEV | https://shadowsecurityscanner.com/epss-vulnerability-prioritization/ |
 | Shield Cyber | Attacker-centric Exposure Management | https://www.shieldcyber.io/ |
+| Shielda | Security Watch, self-hosted vulnerability monitor (open source) | https://github.com/ShieldaAI/security-watch/blob/main/docs/configuration.md#epss |
 | Shodan | CVEDB API | https://cvedb.shodan.io/ |
 | SideChannel | Enclave | https://sidechannel.com/blog/enhance-your-security-measures-with-effective-epss-and-exposure-management/ |
 | Skybox | Vulnerability & Threat Management | https://www.skyboxsecurity.com/products/vulnerability-control/ |
