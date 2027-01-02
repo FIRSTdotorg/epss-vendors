@@ -34,6 +34,7 @@ You can also message Patrick Garrity on Linkedin here: https://www.linkedin.com/
 | Binarly | Transparency Platform | https://binarly.io/capabilities |
 | Black Kite | Third Party & Cyber Risk Management Platform | https://content.blackkite.com/ebook/2025-supply-chain-vulnerability-report/ |
 | Bomber| Bomber | https://github.com/devops-kung-fu/bomber |
+| Breach Briefing | CISA KEV lookup, free website | https://breachbriefing.com/en/kev |
 | Brinqa | Cyber Risk Platform | https://www.brinqa.com/glossary/what-is-epss-score/ |
 | Boost Security | DevSecOps Platform | https://docs.boostsecurity.io/user-guide/new_release.html#2023-03-09 |
 | Cavelo | Attack Surface Management | https://www.cavelo.com |
